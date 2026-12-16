@@ -1,57 +1,64 @@
-## Selam 👋, Ben Beratcan Polat
-<a href='https://www.linkedin.com/in/beratcan-polat-ba437a24b/'><img alt="linkedin" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/linkedin.svg" height='18px'/></a>
+<div align="center">
+  <a href="https://www.beratcanpolat.com/" target="_blank">
+    <img src="./assets/hero-banner.svg" alt="Beratcan Polat — BP-OS Banner" width="100%" />
+  </a>
 
+  <br />
 
-Adıyaman Üniversitesi **Bilgisayar Mühendisliği 4. sınıf** öğrencisiyim 🎓 ve **Full Stack Developer** olma yolunda ilerliyorum 🌐. Yeni teknolojileri keşfetmeyi ve yapay zeka entegreli projeler geliştirerek gerçek dünya problemlerine çözümler üretmeyi seviyorum 🛠️. 
-<br/>
-<br/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&height=42&lines=Bilgisayar+M%C3%BChendisi+%7C+Full-Stack+Geli%C5%9Ftirici;Laravel+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+React+%2F+TypeScript;%C3%96l%C3%A7eklenebilir+REST+API+%C2%B7+Kuyruk+%26+%C3%96nbellek+Mimarileri;Veri+Tutarl%C4%B1l%C4%B1%C4%9F%C4%B1+%C2%B7+RBAC+%C2%B7+Yapay+Zek%C3%A2+Entegrasyonlar%C4%B1" alt="Typing SVG" />
 
-<img align="right" alt="GIF" src="https://camo.githubusercontent.com/b29ccd076df9c6e0356cf2f4b40a1fc2ed03ee0cd9d3fa1d970b757096cb824c/68747470733a2f2f7777772e6d79776562776f726c642e696e2f77702d636f6e74656e742f75706c6f6164732f323031382f30352f7765622d64657369676e2d6b6572616c612e676966" width="360px"/>
-  
-### 🧐 Hakkımda Daha Fazlası
+  <br />
 
-- 🔭 &nbsp; Şu an **DialoAI** (Yapay zeka destekli İngilizce öğretim chatbotu) üzerinde çalışıyorum.
-- 🌱 &nbsp; Şu sıralar **PHP ve Laravel** öğreniyor, **Java Spring Boot** ve **React.js** konularında kendimi geliştiriyorum.
-- 👨🏻‍💻 &nbsp; Projelerimin çoğuna [GitHub Profilimden](https://github.com/Beratcan-Polat?tab=repositories) ulaşabilirsiniz.
-- 🤖 &nbsp; **Yapay Zeka Entegrasyonu** (Hugging Face modelleri) ile projeler geliştirmeye odaklıyım.
-- 💬 &nbsp; Bana **Java, C#, Python** veya **Web Geliştirme** hakkında sorular sorabilirsiniz.
-- 📫 &nbsp; Bana [LinkedIn](https://www.linkedin.com/in/beratcan-polat-ba437a24b/) üzerinden ulaşmaktan çekinmeyin.
+  <a href="https://www.beratcanpolat.com/" target="_blank"><img src="./assets/btn-portfolio.svg" alt="Portfolyo — beratcanpolat.com" height="34" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/beratcan-polat/" target="_blank"><img src="./assets/btn-linkedin.svg" alt="LinkedIn — Beratcan Polat" height="34" /></a>&nbsp;&nbsp;<a href="mailto:beratcannpolat@gmail.com"><img src="./assets/btn-email.svg" alt="E-posta — beratcannpolat@gmail.com" height="34" /></a>
+</div>
 
+---
 
-<br>
+### `01 // PROFİL` — Hakkımda
 
-### 🔨 Diller ve Araçlar
-
-<a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/java/java.svg" alt="Java" height="42px"/></a>
-<a href="https://spring.io/projects/spring-boot" target="_blank"><img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" height="42px"/></a>
-<a href="https://www.php.net/"><img src="https://skillicons.dev/icons?i=php" alt="PHP" title="PHP" height="42px"/></a>
-<a href="https://laravel.com/"><img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" title="Laravel" height="42px"/></a>
-<a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/python/python.svg" alt="Python" height="42px"/></a>
-<a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" height="42px"/></a>
-<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img src="https://skillicons.dev/icons?i=cs" alt="C#" height="42px"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/javascript/javascript.svg" alt="JavaScript" height="42px"/></a>
-<a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/react/react.svg" alt="React" height="42px"/></a>
-<a href="https://nodejs.org" target="_blank"><img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/node/node.svg" alt="Node.js" height="42px"/></a>
-<a href="https://www.mysql.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="42px"/></a>
-<a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/git-scm/git-scm.svg" alt="git" height="42px"/></a>
-
-
-<br>
-
-
-### 📊 GitHub İstatistikleri
+Full Stack geliştirme odağında çalışan bir **Bilgisayar Mühendisiyim**. **Adıyaman Üniversitesi Bilgisayar Mühendisliği** eğitimimle birlikte **PHP (Laravel)**, **Java (Spring Boot)**, **Python (FastAPI)**, **React/TypeScript** ve **C#** teknolojileriyle uçtan uca web ve mobil uygulamalar geliştiriyorum. Ölçeklenebilir REST API mimarileri, kuyruk/önbellek sistemleri, veri tutarlılığı ve yapay zekâ entegrasyonları üzerine üretiyor; geliştirdiğim projeleri bu profilde paylaşıyorum.
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Beratcan-Polat&show_icons=true&theme=transparent&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Beratcan-Polat&layout=compact&theme=transparent" />
+  <img src="./assets/terminal-neofetch.svg" alt="Beratcan Polat Terminal Profili" width="100%" />
 </p>
 
+---
 
-<br>
+### `02 // MİMARİ` — Teknoloji Yığını
 
-### 🛠️ Öne Çıkan Projeler
+| Katman | Teknolojiler |
+| :--- | :--- |
+| **01 // İstemci & Arayüz** | <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,flutter,html,css,bootstrap&theme=dark" height="36" alt="Frontend Teknolojileri" /> |
+| **02 // Backend, API & Kuyruk** | <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,py,fastapi,cs,dotnet,nodejs,redis&theme=dark" height="36" alt="Backend Teknolojileri" /> |
+| **03 // Veri, Bulut & DevOps** | <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,aws,git,github,vscode&theme=dark" height="36" alt="Veri ve Bulut Teknolojileri" /> |
 
-- **DialoAI:** İngilizce öğrenimi için geliştirilmiş yapay zeka destekli chatbot (FastAPI & React).
-- **RentACar-Desktop-System:** C# Web API ve WinForms ile geliştirilmiş araç kiralama sistemi.
-- **Atomik Bilgi:** Sadece HTML ve CSS kullanılarak hazırlanmış kapsamlı okul projesi.
+---
 
+### `03 // SİSTEMLER` — Öne Çıkan Mühendislik Projeleri
+
+| Sistem | Teknolojiler | Mimari & Öne Çıkan Özellikler |
+| :--- | :--- | :--- |
+| [**HookDesk**](https://github.com/Beratcan-Polat/HookDesk) | `Laravel` · `React` · `TypeScript` · `PostgreSQL` · `Redis` · `Docker` | Olay kabulünü teslimattan ayıran Redis kuyruk worker'ları ile at-least-once teslimat, imzalı webhook gönderimi, idempotency kontrolü, satır kilidi, RBAC yetkileri ve izlenebilirlik paneli. |
+| [**QR-Menu**](https://github.com/Beratcan-Polat/QR-Menu) | `Laravel` · `PHP` · `MySQL` · `iyzico` · `Chart.js` | HttpOnly imzalı ortak masa oturumu, 3 katmanlı güvenlik (geofence / masa PIN / garson onayı), `lockForUpdate` satır kilidi ile 3 modlu hesap bölüşümü, iyzico entegrasyonu ve canlı mutfak akışı. |
+| [**arac-kiralama**](https://github.com/Beratcan-Polat/arac-kiralama) | `Spring Boot` · `React Native` · `FastAPI` · `MySQL` · `AWS EC2` | JWT & RBAC tabanlı REST API, tarih çakışma kontrollü rezervasyon ve dinamik fiyatlandırma, Gemini API araç öneri asistanı ve FastAPI tabanlı bağımsız e-posta bildirim mikroservisi. |
+| [**b2b-stok-yonetimi**](https://github.com/Beratcan-Polat/b2b-stok-yonetimi) | `Laravel` · `PHP` · `MySQL` | İlişkisel stok takibi, bayi sipariş yönetimi ve rol bazlı yetkilendirme akışlarıyla geliştirilmiş B2B stok yönetim paneli. |
+| [**kargo-takip-sistemi**](https://github.com/Beratcan-Polat/kargo-takip-sistemi) | `Laravel` · `PHP` · `MySQL` | Gönderi yaşam döngüsü, durum geçişleri ve operasyonel takip süreçleri için tasarlanmış kargo takip monorepo sistemi. |
+
+> Etkileşimli vaka analizleri ve terminal deneyimi için **[beratcanpolat.com](https://www.beratcanpolat.com/)** adresini ziyaret edebilirsiniz.
+
+---
+
+### `04 // TELEMETRİ` — GitHub İstatistikleri & Katkı Grafiği
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Beratcan-Polat&show_icons=true&include_all_commits=true&count_private=true&locale=tr&bg_color=0b0f16&title_color=22d3ee&text_color=f1f5f9&icon_color=c8ff2e&border_color=1e293b&border_radius=12" alt="Beratcan Polat GitHub İstatistikleri" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Beratcan-Polat&locale=tr&background=0b0f16&border=1e293b&stroke=1e293b&ring=22d3ee&fire=c8ff2e&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&border_radius=12" alt="Beratcan Polat Katkı Serisi" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beratcan-Polat/Beratcan-Polat/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Beratcan-Polat/Beratcan-Polat/output/github-snake.svg" />
+    <img alt="GitHub Katkı Yılanı Animasyonu" src="https://raw.githubusercontent.com/Beratcan-Polat/Beratcan-Polat/output/github-snake-dark.svg" />
+  </picture>
+</p>

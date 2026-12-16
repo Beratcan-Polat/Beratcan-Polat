@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 34" width="198" height="34" role="img" aria-label="Portfolio: beratcanpolat.com">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="196.5" height="32.5" rx="16.25" fill="#0b0f16" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.25"/>
+  <g transform="translate(18, 9)" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="8" cy="8" r="6.5"/>
+    <ellipse cx="8" cy="8" rx="2.8" ry="6.5"/>
+    <line x1="1.8" y1="8" x2="14.2" y2="8"/>
+  </g>
+  <text x="42" y="21.5" fill="#f1f5f9" font-size="12" font-weight="600" class="mono">beratcanpolat.com</text>
+</svg>
