@@ -1,15 +1,23 @@
 <div align="center">
   <a href="https://www.beratcanpolat.com/" target="_blank">
-    <img src="./assets/hero-banner.svg" alt="Beratcan Polat — BP-OS Banner" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg" />
+      <img src="./assets/hero-banner-light.svg" alt="Beratcan Polat — BP-OS Banner" width="100%" />
+    </picture>
   </a>
 
   <br />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&height=42&lines=Bilgisayar+M%C3%BChendisi+%7C+Full-Stack+Geli%C5%9Ftirici;Laravel+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+React+%2F+TypeScript;%C3%96l%C3%A7eklenebilir+REST+API+%C2%B7+Kuyruk+%26+%C3%96nbellek+Mimarileri;Veri+Tutarl%C4%B1l%C4%B1%C4%9F%C4%B1+%C2%B7+RBAC+%C2%B7+Yapay+Zek%C3%A2+Entegrasyonlar%C4%B1" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&height=42&lines=Bilgisayar+M%C3%BChendisi+%7C+Full-Stack+Geli%C5%9Ftirici;Laravel+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+React+%2F+TypeScript;%C3%96l%C3%A7eklenebilir+REST+API+%C2%B7+Kuyruk+%26+%C3%96nbellek+Mimarileri;Veri+Tutarl%C4%B1l%C4%B1%C4%9F%C4%B1+%C2%B7+RBAC+%C2%B7+Yapay+Zek%C3%A2+Entegrasyonlar%C4%B1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=760&height=42&lines=Bilgisayar+M%C3%BChendisi+%7C+Full-Stack+Geli%C5%9Ftirici;Laravel+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+React+%2F+TypeScript;%C3%96l%C3%A7eklenebilir+REST+API+%C2%B7+Kuyruk+%26+%C3%96nbellek+Mimarileri;Veri+Tutarl%C4%B1l%C4%B1%C4%9F%C4%B1+%C2%B7+RBAC+%C2%B7+Yapay+Zek%C3%A2+Entegrasyonlar%C4%B1" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=760&height=42&lines=Bilgisayar+M%C3%BChendisi+%7C+Full-Stack+Geli%C5%9Ftirici;Laravel+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+React+%2F+TypeScript;%C3%96l%C3%A7eklenebilir+REST+API+%C2%B7+Kuyruk+%26+%C3%96nbellek+Mimarileri;Veri+Tutarl%C4%B1l%C4%B1%C4%9F%C4%B1+%C2%B7+RBAC+%C2%B7+Yapay+Zek%C3%A2+Entegrasyonlar%C4%B1" alt="Typing SVG" />
+  </picture>
 
   <br />
 
-  <a href="https://www.beratcanpolat.com/" target="_blank"><img src="./assets/btn-portfolio.svg" alt="Portfolyo — beratcanpolat.com" height="34" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/beratcan-polat/" target="_blank"><img src="./assets/btn-linkedin.svg" alt="LinkedIn — Beratcan Polat" height="34" /></a>&nbsp;&nbsp;<a href="mailto:beratcannpolat@gmail.com"><img src="./assets/btn-email.svg" alt="E-posta — beratcannpolat@gmail.com" height="34" /></a>
+  <a href="https://www.beratcanpolat.com/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img src="./assets/btn-portfolio-light.svg" alt="Portfolyo — beratcanpolat.com" height="34" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/beratcan-polat/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img src="./assets/btn-linkedin-light.svg" alt="LinkedIn — Beratcan Polat" height="34" /></picture></a>&nbsp;&nbsp;<a href="mailto:beratcannpolat@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img src="./assets/btn-email-light.svg" alt="E-posta — beratcannpolat@gmail.com" height="34" /></picture></a>
 </div>
 
 ---
@@ -19,7 +27,11 @@
 Full Stack geliştirme odağında çalışan bir **Bilgisayar Mühendisiyim**. **Adıyaman Üniversitesi Bilgisayar Mühendisliği** eğitimimle birlikte **PHP (Laravel)**, **Java (Spring Boot)**, **Python (FastAPI)**, **React/TypeScript** ve **C#** teknolojileriyle uçtan uca web ve mobil uygulamalar geliştiriyorum. Ölçeklenebilir REST API mimarileri, kuyruk/önbellek sistemleri, veri tutarlılığı ve yapay zekâ entegrasyonları üzerine üretiyor; geliştirdiğim projeleri bu profilde paylaşıyorum.
 
 <p align="center">
-  <img src="./assets/terminal-neofetch.svg" alt="Beratcan Polat Terminal Profili" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-neofetch.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-neofetch-light.svg" />
+    <img src="./assets/terminal-neofetch-light.svg" alt="Beratcan Polat — profile.json Profil Kartı" width="100%" />
+  </picture>
 </p>
 
 ---
@@ -28,9 +40,9 @@ Full Stack geliştirme odağında çalışan bir **Bilgisayar Mühendisiyim**. *
 
 | Katman | Teknolojiler |
 | :--- | :--- |
-| **01 // İstemci & Arayüz** | <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,flutter,html,css,bootstrap&theme=dark" height="36" alt="Frontend Teknolojileri" /> |
-| **02 // Backend, API & Kuyruk** | <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,py,fastapi,cs,dotnet,nodejs,redis&theme=dark" height="36" alt="Backend Teknolojileri" /> |
-| **03 // Veri, Bulut & DevOps** | <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,aws,git,github,vscode&theme=dark" height="36" alt="Veri ve Bulut Teknolojileri" /> |
+| **01 // İstemci & Arayüz** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,flutter,html,css,bootstrap&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,flutter,html,css,bootstrap&theme=light" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,flutter,html,css,bootstrap&theme=light" height="36" alt="Frontend Teknolojileri" /></picture> |
+| **02 // Backend, API & Kuyruk** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,java,spring,py,fastapi,cs,dotnet,nodejs,redis&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,java,spring,py,fastapi,cs,dotnet,nodejs,redis&theme=light" /><img src="https://skillicons.dev/icons?i=php,laravel,java,spring,py,fastapi,cs,dotnet,nodejs,redis&theme=light" height="36" alt="Backend Teknolojileri" /></picture> |
+| **03 // Veri, Bulut & DevOps** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,docker,aws,git,github,vscode&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,docker,aws,git,github,vscode&theme=light" /><img src="https://skillicons.dev/icons?i=postgres,mysql,docker,aws,git,github,vscode&theme=light" height="36" alt="Veri ve Bulut Teknolojileri" /></picture> |
 
 ---
 
@@ -48,17 +60,16 @@ Full Stack geliştirme odağında çalışan bir **Bilgisayar Mühendisiyim**. *
 
 ---
 
-### `04 // TELEMETRİ` — GitHub İstatistikleri & Katkı Grafiği
+### `04 // TELEMETRİ` — GitHub İstatistikleri & Sistem Akışı
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Beratcan-Polat&show_icons=true&include_all_commits=true&count_private=true&locale=tr&bg_color=0b0f16&title_color=22d3ee&text_color=f1f5f9&icon_color=c8ff2e&border_color=1e293b&border_radius=12" alt="Beratcan Polat GitHub İstatistikleri" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Beratcan-Polat&locale=tr&background=0b0f16&border=1e293b&stroke=1e293b&ring=22d3ee&fire=c8ff2e&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&border_radius=12" alt="Beratcan Polat Katkı Serisi" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=Beratcan-Polat&show_icons=true&include_all_commits=true&count_private=true&locale=tr&bg_color=0b0f16&title_color=22d3ee&text_color=f1f5f9&icon_color=c8ff2e&border_color=1e293b&border_radius=12" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=Beratcan-Polat&show_icons=true&include_all_commits=true&count_private=true&locale=tr&bg_color=ffffff&title_color=0284c7&text_color=0f172a&icon_color=059669&border_color=d0d7de&border_radius=12" /><img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Beratcan-Polat&show_icons=true&include_all_commits=true&count_private=true&locale=tr&bg_color=ffffff&title_color=0284c7&text_color=0f172a&icon_color=059669&border_color=d0d7de&border_radius=12" alt="Beratcan Polat GitHub İstatistikleri" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Beratcan-Polat&locale=tr&background=0b0f16&border=1e293b&stroke=1e293b&ring=22d3ee&fire=c8ff2e&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&border_radius=12" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Beratcan-Polat&locale=tr&background=ffffff&border=d0d7de&stroke=e2e8f0&ring=0284c7&fire=059669&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=0284c7&sideLabels=475569&dates=64748b&border_radius=12" /><img width="48%" src="https://streak-stats.demolab.com?user=Beratcan-Polat&locale=tr&background=ffffff&border=d0d7de&stroke=e2e8f0&ring=0284c7&fire=059669&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=0284c7&sideLabels=475569&dates=64748b&border_radius=12" alt="Beratcan Polat Katkı Serisi" /></picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beratcan-Polat/Beratcan-Polat/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Beratcan-Polat/Beratcan-Polat/output/github-snake.svg" />
-    <img alt="GitHub Katkı Yılanı Animasyonu" src="https://raw.githubusercontent.com/Beratcan-Polat/Beratcan-Polat/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-flow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-flow-light.svg" />
+    <img src="./assets/architecture-flow-light.svg" alt="Full-Stack Sistem Mimarisi Veri Akışı" width="100%" />
   </picture>
 </p>
